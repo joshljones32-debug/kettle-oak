@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kettle & Oak — Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Jost:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+ 
+  <nav id="navbar">
+    <div class="logo">Kettle & Oak</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+ 
+  <!-- Page Header -->
+  <section class="page-header">
+    <p class="eyebrow">A Visual Tour</p>
+    <h1>The Gallery</h1>
+    <p class="header-sub">Every cup tells a story. Take a look inside Kettle & Oak.</p>
+  </section>
+ 
+  <!-- Slideshow (required) -->
+  <section class="section">
+    <h2 style="text-align:center; margin-bottom:32px;">Featured Moments</h2>
+    <div class="slideshow">
+      <div class="slides">
+        <div class="slide active">
+          <img src="./images/honey oat latte cover.jpg" alt="Honey Oat Latte served in a ceramic mug with a leaf pattern in the foam">
+          <p class="slide-caption">Honey Oat Latte — our most-loved morning drink</p>
+        </div>
+        <div class="slide">
+          <img src="./images/Toasted Hazelnut Cold Brew cover.jpg" alt="Toasted Hazelnut Cold Brew in a tall glass with a cream swirl on top">
+          <p class="slide-caption">Toasted Hazelnut Cold Brew — slow-steeped perfection</p>
+        </div>
+        <div class="slide">
+          <img src="./images/Brown Butter Croissant.jpg" alt="Freshly baked Brown Butter Croissant on a wooden board">
+          <p class="slide-caption">Brown Butter Croissant — baked fresh every morning</p>
+        </div>
+        <div class="slide">
+          <img src="./images/Our story 1.avif" alt="Kettle and Oak team members gathered together inside the cafe">
+          <p class="slide-caption">The team that makes it all happen</p>
+        </div>
+      </div>
+      <button class="slide-btn prev" aria-label="Previous slide">&#8592;</button>
+      <button class="slide-btn next" aria-label="Next slide">&#8594;</button>
+      <div class="slide-dots"></div>
+    </div>
+  </section>
+ 
+  <!-- Image Grid -->
+  <section class="section">
+    <h2 style="margin-bottom:32px;">Inside the Café</h2>
+    <div class="gallery-grid">
+ 
+      <figure class="gallery-item">
+        <img src="./images/honey oat latte cover.jpg" alt="Close-up of a Honey Oat Latte with latte art on top">
+        <figcaption>Honey Oat Latte</figcaption>
+      </figure>
+ 
+      <figure class="gallery-item">
+        <img src="./images/Toasted Hazelnut Cold Brew cover.jpg" alt="Toasted Hazelnut Cold Brew with ice and hazelnut cream">
+        <figcaption>Hazelnut Cold Brew</figcaption>
+      </figure>
+ 
+      <figure class="gallery-item">
+        <img src="./images/Brown Butter Croissant.jpg" alt="Golden brown butter croissant with flaky layers visible">
+        <figcaption>Brown Butter Croissant</figcaption>
+      </figure>
+ 
+      <figure class="gallery-item">
+        <img src="./images/Our story 1.avif" alt="Staff members smiling together in the Kettle and Oak cafe space">
+        <figcaption>Our People</figcaption>
+      </figure>
+ 
+      <figure class="gallery-item">
+        <img src="./images/honey oat latte cover.jpg" alt="Morning light coming through the cafe windows onto a coffee cup">
+        <figcaption>Morning Light</figcaption>
+      </figure>
+ 
+      <figure class="gallery-item">
+        <img src="./images/Brown Butter Croissant.jpg" alt="Pastry display case showing fresh baked goods lined up neatly">
+        <figcaption>Fresh Baked Daily</figcaption>
+      </figure>
+ 
+    </div>
+  </section>
+ 
+  <!-- Embedded Video (required) -->
+  <section class="section section-dark">
+    <div class="video-section">
+      <p class="eyebrow">Behind the Cup</p>
+      <h2>How We Brew</h2>
+      <p>Watch how our baristas approach every drink — from bean selection to the final pour.</p>
+      <div class="video-wrap">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/ZoRBsK2KeM8"
+          title="Coffee brewing process video — how baristas craft espresso drinks"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+ 
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Kettle & Oak</div>
+      <p>Crafted with care in New York City.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="copyright">© 2025 Kettle & Oak. All rights reserved.</p>
+    </div>
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
